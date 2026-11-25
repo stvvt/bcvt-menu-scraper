@@ -10148,5 +10148,33 @@
       "name": "Insalata di pomodori, cetrioli e peperoni",
       "description": "Un'insalata fresca composta da pomodori freschi tagliati, cetrioli e peperoni, solitamente condita con un po' di sale, olio d'oliva e prezzemolo fresco. Ideale come antipasto rinfrescante o contorno."
     }
+  },
+  "Домашна туршия": {
+    "bg": {
+      "name": "Домашна туршия",
+      "description": "Тази традиционна българска туршия се приготвя от свежи зеленчуци като краставици, зеле, моркови и чушки, които се осоляват и оставят да ферментират в затворени буркани. Получава се киселка и хрупкава подправка, която се сервира като допълнение към основното ястие или като закуска."
+    },
+    "en": {
+      "name": "Homemade Pickles",
+      "description": "This traditional Bulgarian pickle is made from fresh vegetables like cucumbers, cabbage, carrots, and peppers, which are salted and left to ferment in sealed jars. It results in a tangy and crunchy condiment that is served as a side dish or snack."
+    },
+    "it": {
+      "name": "Pickle Fatto in Casa",
+      "description": "Questa tradizionale conserva bulgara viene preparata con verdure fresche come cetrioli, cavolo, carote e peperoni, salate e lasciate fermentare in barattoli chiusi. Risulta essere un condimento acido e croccante, servito come accompagnamento o spuntino."
+    }
+  },
+  "Печена ябълка с лешници, канела и мед": {
+    "bg": {
+      "name": "Печена ябълка с лешници, канела и мед",
+      "description": "Това е топла и ароматна десертна ябълка, която е изпечена до златисто. Вътре в нея се добавят натрошени лешници, щипка канела и лъжица мед, придаващи ú богат вкус и успокояваща сладост."
+    },
+    "en": {
+      "name": "Baked apple with hazelnuts, cinnamon, and honey",
+      "description": "This is a warm and aromatic baked apple dessert, cooked until golden. Inside, it is filled with crushed hazelnuts, a pinch of cinnamon, and a spoonful of honey, providing a rich flavor and soothing sweetness."
+    },
+    "it": {
+      "name": "Mela al forno con nocciole, cannella e miele",
+      "description": "Questa è una mele al forno calda e aromatica, cotta fino a diventare dorata. All'interno, è riempita con nocciole tritate, un pizzico di cannella e un cucchiaio di miele, che conferiscono un gusto ricco e una dolcezza confortante."
+    }
   }
 }

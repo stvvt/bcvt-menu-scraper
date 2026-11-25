@@ -3666,6 +3666,23 @@
     ]
   },
   {
+    "name": "Домашна туршия",
+    "prices": [
+      {
+        "dateText": "25/11",
+        "date": "2026-11-25",
+        "price": "1.55",
+        "currency": "EUR"
+      }
+    ],
+    "images": [
+      {
+        "date": "2026-11-25",
+        "imageUrl": "https://bcvt.eu/sbf/bgerp/_tb_/b6365adc-200.webp"
+      }
+    ]
+  },
+  {
     "name": "Домашно кюфте на скара",
     "prices": [
       {
@@ -6543,12 +6560,24 @@
         "currency": "лв",
         "weight": "300",
         "unit": "гр"
+      },
+      {
+        "dateText": "25/11",
+        "date": "2026-11-25",
+        "price": "1.50",
+        "currency": "EUR",
+        "weight": "300",
+        "unit": "гр"
       }
     ],
     "images": [
       {
         "date": "2025-10-31",
         "imageUrl": "https://bcvt.eu/sbf/bgerp/_tb_/3cc31dac-200.png"
+      },
+      {
+        "date": "2026-11-25",
+        "imageUrl": "https://bcvt.eu/sbf/bgerp/_tb_/3cc31dac-200.webp"
       }
     ]
   },
@@ -10235,6 +10264,20 @@
         "imageUrl": "https://bcvt.eu/sbf/bgerp/_tb_/40d33d93-200.jpg"
       }
     ]
+  },
+  {
+    "name": "Печена ябълка с лешници, канела и мед",
+    "prices": [
+      {
+        "dateText": "25/11",
+        "date": "2026-11-25",
+        "price": "1.99",
+        "currency": "EUR",
+        "weight": "150",
+        "unit": "гр"
+      }
+    ],
+    "images": []
   },
   {
     "name": "Печени картофи",
