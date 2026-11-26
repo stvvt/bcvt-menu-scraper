@@ -7303,6 +7303,34 @@
     ]
   },
   {
+    "name": "Лаврак с чери домати и маслини",
+    "prices": [
+      {
+        "dateText": "26/11",
+        "date": "2026-11-26",
+        "price": "8.10",
+        "currency": "EUR",
+        "weight": "200",
+        "unit": "гр"
+      }
+    ],
+    "images": []
+  },
+  {
+    "name": "Лазаня ал песто",
+    "prices": [
+      {
+        "dateText": "26/11",
+        "date": "2026-11-26",
+        "price": "3.40",
+        "currency": "EUR",
+        "weight": "350",
+        "unit": "гр"
+      }
+    ],
+    "images": []
+  },
+  {
     "name": "Лазаня с морски дарове",
     "prices": [
       {
@@ -9178,6 +9206,20 @@
     ]
   },
   {
+    "name": "Панакота с горски плодове",
+    "prices": [
+      {
+        "dateText": "26/11",
+        "date": "2026-11-26",
+        "price": "1.40",
+        "currency": "EUR",
+        "weight": "150",
+        "unit": "гр"
+      }
+    ],
+    "images": []
+  },
+  {
     "name": "Пандишпаново руло с крем",
     "prices": [
       {
@@ -10145,6 +10187,20 @@
     ]
   },
   {
+    "name": "Пенне арабиата",
+    "prices": [
+      {
+        "dateText": "26/11",
+        "date": "2026-11-26",
+        "price": "2.00",
+        "currency": "EUR",
+        "weight": "300",
+        "unit": "гр"
+      }
+    ],
+    "images": []
+  },
+  {
     "name": "Печен кашкавал в кори",
     "prices": [
       {
@@ -10327,6 +10383,20 @@
         "dateText": "15/10",
         "date": "2026-10-15",
         "price": "1.70",
+        "currency": "EUR",
+        "weight": "200",
+        "unit": "гр"
+      }
+    ],
+    "images": []
+  },
+  {
+    "name": "Печени картофи с розмарин",
+    "prices": [
+      {
+        "dateText": "26/11",
+        "date": "2026-11-26",
+        "price": "2.00",
         "currency": "EUR",
         "weight": "200",
         "unit": "гр"
@@ -12408,6 +12478,20 @@
     ]
   },
   {
+    "name": "Пуешки скалопини със сос",
+    "prices": [
+      {
+        "dateText": "26/11",
+        "date": "2026-11-26",
+        "price": "8.20",
+        "currency": "EUR",
+        "weight": "300",
+        "unit": "гр"
+      }
+    ],
+    "images": []
+  },
+  {
     "name": "Пуешко с ориз и сушен домат",
     "prices": [
       {
@@ -12733,6 +12817,20 @@
         "price": "3.70",
         "currency": "EUR",
         "weight": "250",
+        "unit": "гр"
+      }
+    ],
+    "images": []
+  },
+  {
+    "name": "Пълнено пилешко филе с моцарела и сушен домат",
+    "prices": [
+      {
+        "dateText": "26/11",
+        "date": "2026-11-26",
+        "price": "5.50",
+        "currency": "EUR",
+        "weight": "300",
         "unit": "гр"
       }
     ],
@@ -14543,6 +14641,20 @@
     "images": []
   },
   {
+    "name": "Салата рукола с чери домати и пармезан",
+    "prices": [
+      {
+        "dateText": "26/11",
+        "date": "2026-11-26",
+        "price": "3.90",
+        "currency": "EUR",
+        "weight": "150",
+        "unit": "гр"
+      }
+    ],
+    "images": []
+  },
+  {
     "name": "Салата с кус-кус, кис. краставици, маслини, шунка",
     "prices": [
       {
@@ -16135,6 +16247,20 @@
     "images": []
   },
   {
+    "name": "Свинско филе с прошуто и пармезан",
+    "prices": [
+      {
+        "dateText": "26/11",
+        "date": "2026-11-26",
+        "price": "6.10",
+        "currency": "EUR",
+        "weight": "250",
+        "unit": "гр"
+      }
+    ],
+    "images": []
+  },
+  {
     "name": "Свинско шишче на скара",
     "prices": [
       {
@@ -17190,6 +17316,20 @@
     "images": []
   },
   {
+    "name": "Супа Страчатела с пилешко и спанак",
+    "prices": [
+      {
+        "dateText": "26/11",
+        "date": "2026-11-26",
+        "price": "2.70",
+        "currency": "EUR",
+        "weight": "300",
+        "unit": "гр"
+      }
+    ],
+    "images": []
+  },
+  {
     "name": "Супа топчета",
     "prices": [
       {
@@ -18031,12 +18171,24 @@
         "currency": "лв",
         "weight": "150",
         "unit": "гр"
+      },
+      {
+        "dateText": "26/11",
+        "date": "2026-11-26",
+        "price": "3.00",
+        "currency": "EUR",
+        "weight": "150",
+        "unit": "гр"
       }
     ],
     "images": [
       {
         "date": "2026-03-06",
         "imageUrl": "https://bcvt.eu/sbf/bgerp/_tb_/04985901-200.jpg"
+      },
+      {
+        "date": "2026-11-26",
+        "imageUrl": "https://bcvt.eu/sbf/bgerp/_tb_/1f308ee3-200.webp"
       }
     ]
   },
@@ -18631,6 +18783,20 @@
     ]
   },
   {
+    "name": "Фокача с розмарин и маслини",
+    "prices": [
+      {
+        "dateText": "26/11",
+        "date": "2026-11-26",
+        "price": "1.00",
+        "currency": "EUR",
+        "weight": "120",
+        "unit": "гр"
+      }
+    ],
+    "images": []
+  },
+  {
     "name": "Френска лучена супа",
     "prices": [
       {
@@ -18937,12 +19103,24 @@
         "currency": "лв",
         "weight": "250",
         "unit": "гр"
+      },
+      {
+        "dateText": "26/11",
+        "date": "2026-11-26",
+        "price": "4.00",
+        "currency": "EUR",
+        "weight": "250",
+        "unit": "гр"
       }
     ],
     "images": [
       {
         "date": "2025-10-02",
         "imageUrl": "https://bcvt.eu/sbf/bgerp/_tb_/f3aaa322-200.jpg"
+      },
+      {
+        "date": "2026-11-26",
+        "imageUrl": "https://bcvt.eu/sbf/bgerp/_tb_/f3aaa322-200.webp"
       }
     ]
   },

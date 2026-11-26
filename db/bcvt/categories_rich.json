@@ -10176,5 +10176,159 @@
       "name": "Mela al forno con nocciole, cannella e miele",
       "description": "Questa è una mele al forno calda e aromatica, cotta fino a diventare dorata. All'interno, è riempita con nocciole tritate, un pizzico di cannella e un cucchiaio di miele, che conferiscono un gusto ricco e una dolcezza confortante."
     }
+  },
+  "Лаврак с чери домати и маслини": {
+    "bg": {
+      "name": "Лаврак с чери домати и маслини",
+      "description": "Това ястие представлява печен лаврак, сервирано с свежи чери домати и маслини. Месото на рибата е крехко и ароматно, а съчетанието с плодовете на домати и маслини създава хармоничен вкус с лек морски оттенък."
+    },
+    "en": {
+      "name": "Sea Bream with Cherry Tomatoes and Olives",
+      "description": "This dish features baked sea bream served with fresh cherry tomatoes and olives. The fish is tender and aromatic, and the combination with the sweet tomatoes and briny olives creates a harmonious flavor with a hint of море."
+    },
+    "it": {
+      "name": "Orata con pomodorini ciliegia e olive",
+      "description": "Questo piatto presenta orata al forno servita con pomodorini ciliegia freschi e olive. Il pesce è tenero e aromatico, e la combinazione con i dolci pomodorini e le olive salate crea un sapore armonioso con un leggero aroma di mare."
+    }
+  },
+  "Лазаня ал песто": {
+    "bg": {
+      "name": "Лазаня ал песто",
+      "description": "Класическо италианско ястие, включващо слоеста паста, покрита с ароматен базиликов сос песто, сирене и пикантен месен сос. Характерно с богати вкусови нюанси и апетитен външен вид."
+    },
+    "en": {
+      "name": "Lasagna al Pesto",
+      "description": "A classic Italian dish featuring layered pasta topped with fragrant basil pesto sauce, cheese, and a savory meat sauce. Known for its rich flavors and appealing appearance."
+    },
+    "it": {
+      "name": "Lasagna al Pesto",
+      "description": "Un piatto classico italiano con pasta a strati, coperta da un profumato sugo al pesto di basilico, formaggio e un saporito sugo di carne. Caratterizzato da sapori ricchi e un aspetto invitante."
+    }
+  },
+  "Панакота с горски плодове": {
+    "bg": {
+      "name": "Панакота с горски плодове",
+      "description": "Класическо италианско десертно ястие, приготвено от кремообразна сметана, подсладена и ароматизирана с ванилия, която се охлажда и сервира с богат слой от свежи и сладки горски плодове като малини, къпини и ягоди. Този десерт е ленив и кремообразен, със свежест и сладост, които създават приятен контраст."
+    },
+    "en": {
+      "name": "Panna Cotta with Forest Fruits",
+      "description": "A classic Italian dessert made from creamy, sweetened, and vanilla-flavored cream that is chilled and served with a rich layer of fresh and sweet forest fruits like raspberries, blackberries, and strawberries. This dessert is smooth and creamy, with a fresh and sweet taste that creates a delightful contrast."
+    },
+    "it": {
+      "name": "Panna cotta con frutti di bosco",
+      "description": "Un classico dessert italiano a base di una crema morbida, dolcificata e aromatizzata alla vaniglia, raffreddata e servita con un ricco strato di frutti di bosco freschi e dolci come lamponi, more e fragole. Questo dessert è liscio e cremoso, con una freschezza e dolcezza che creano un piacevole contrasto."
+    }
+  },
+  "Пенне арабиата": {
+    "bg": {
+      "name": "Пенне арабиата",
+      "description": "Пенне арабиата е италианско паста ястие, което се приготвя с къси тръбички паста (пенне), покрити с пикантен доматен сос, с добавени чесън, лук и чушки. Обикновено се поднася горещо и може да се гарнира с настърган пармезан или лютив пипер за допълнителен вкус."
+    },
+    "en": {
+      "name": "Penne Arrabbiata",
+      "description": "Penne Arrabbiata is an Italian pasta dish made with short tube-shaped pasta called penne, covered in a spicy tomato sauce with garlic, onion, and chili peppers. It is usually served hot and can be garnished with grated Parmesan or chili flakes for an extra kick."
+    },
+    "it": {
+      "name": "Penne Arrabbiata",
+      "description": "Penne Arrabbiata è un piatto di pasta italiano preparato con penne, una pasta a forma di piccoli tubi, coperta da una salsa di pomodoro piccante con aglio, cipolla e peperoncino. Viene servito caldo e può essere guarnito con Parmigiano grattugiato o peperoncino in fiocchi per un sapore extra."
+    }
+  },
+  "Печени картофи с розмарин": {
+    "bg": {
+      "name": "Печени картофи с розмарин",
+      "description": "Това ястие включва картофи, нарязани на големи парчета, които се пекат до златисто в фурната, обикновено с добавяне на свеж розмарин, зехтин и подправки. Получават се ароматни, хрупкави отвън и меки отвътре картофи, които са идеални като гарнитура или самостоятелно ястие."
+    },
+    "en": {
+      "name": "Roasted Potatoes with Rosemary",
+      "description": "This dish consists of potatoes cut into large chunks, roasted until golden in the oven, typically with fresh rosemary, olive oil, and spices. The result is fragrant, crispy outside and soft inside potatoes, perfect as a side dish or a main course."
+    },
+    "it": {
+      "name": "Patate al forno con rosmarino",
+      "description": "Questo piatto comprende patate tagliate a pezzi grandi, cotte al forno fino a doratura, generalmente con aggiunta di rosmarino fresco, olio d'oliva e spezie. Le patate risultano aromatiche, croccanti all'esterno e morbide all’interno, ideali come contorno o piatto principale."
+    }
+  },
+  "Пуешки скалопини със сос": {
+    "bg": {
+      "name": "Пуешки скалопини със сос",
+      "description": "Това ястие включва тънки филийки от пуешко месо, които се изпичат или пържат до златисто, и се сервират с богат сос, обикновено на базата на домати или гъби, придружени с гарнитура като картофи или зеленчуци."
+    },
+    "en": {
+      "name": "Turkey Scaloppini with Sauce",
+      "description": "This dish features thin slices of turkey meat, which are either baked or fried until golden, served with a rich sauce, usually based on tomatoes or mushrooms, accompanied by a side such as potatoes or vegetables."
+    },
+    "it": {
+      "name": "Scaloppine di tacchino con salsa",
+      "description": "Questo piatto comprende sottili fette di carne di tacchino, cotte al forno o fritte fino a doratura, servite con una salsa ricca, solitamente a base di pomodoro o funghi, accompagnate da contorni come patate o verdure."
+    }
+  },
+  "Пълнено пилешко филе с моцарела и сушен домат": {
+    "bg": {
+      "name": "Пълнено пилешко филе с моцарела и сушен домат",
+      "description": "Това ястие представлява филета от пилешко месо, които са внимателно напълнени с моцарела и сушени домати, след което са запечатани и запечени до златисто. Получава се сочна и ароматна комбинация, отличаваща се с богат вкус и нежна текстура."
+    },
+    "en": {
+      "name": "Stuffed Chicken Fillet with Mozzarella and Dried Tomato",
+      "description": "This dish consists of chicken breast fillets carefully stuffed with mozzarella cheese and dried tomatoes, then sealed and baked until golden. It creates a juicy and flavorful combination, characterized by a rich taste and tender texture."
+    },
+    "it": {
+      "name": "Petto di pollo ripieno con mozzarella e pomodori secchi",
+      "description": "Questo piatto consiste in filetti di pollo accuratamente farciti con mozzarella e pomodori secchi, poi sigillati e cotti al forno fino a doratura. Si ottiene una combinazione succosa e saporita, caratterizzata da un gusto ricco e una consistenza tenera."
+    }
+  },
+  "Салата рукола с чери домати и пармезан": {
+    "bg": {
+      "name": "Салата рукола с чери домати и пармезан",
+      "description": "Това е свежа салата, състояща се от свежи листа рукола, зрели чери домати и тънки парчета пармезан. Обикновено се поднася с леко дресинг от зехтин и балсамов оцет, като допълнение към основно ястие или като свеж старт на хранене."
+    },
+    "en": {
+      "name": "Arugula Salad with Cherry Tomatoes and Parmesan",
+      "description": "This is a fresh salad consisting of crisp arugula leaves, ripe cherry tomatoes, and thin slices of Parmesan cheese. It is typically served with a light dressing made of olive oil and balsamic vinegar, as a side dish or a refreshing starter."
+    },
+    "it": {
+      "name": "Insalata di rucola con pomodorini e Parmesan",
+      "description": "Questa è un'insalata fresca composta da foglie di rucola croccanti, pomodorini maturi e sottili fette di formaggio Parmesan. Viene solitamente servita con un leggero condimento di olio d'oliva e aceto balsamico, come piatto di accompagnamento o come antipasto rinfrescante."
+    }
+  },
+  "Свинско филе с прошуто и пармезан": {
+    "bg": {
+      "name": "Свинско филе с прошуто и пармезан",
+      "description": "Това е вкусно ястие, приготвено с тънки резени прошуто, обвиващи сочно свинско филе, поднесено със настърган пармезан. Хрускавото прошуто придава богат вкус, а пармезанът добавя кремообразна нотка, създавайки хармонично съчетание."
+    },
+    "en": {
+      "name": "Pork fillet with prosciutto and Parmesan",
+      "description": "This is a delicious dish made with thin slices of prosciutto wrapping tender pork fillet, served with grated Parmesan cheese. The crispy prosciutto adds a rich flavor, while the Parmesan provides a creamy note, creating a harmonious combination."
+    },
+    "it": {
+      "name": "Filetto di maiale con prosciutto e Parmigiano",
+      "description": "Questo è un piatto delizioso preparato con sottili fette di prosciutto che avvolgono un tenero filetto di maiale, servito con Parmigiano grattugiato. Il prosciutto croccante conferisce un sapore ricco, mentre il Parmigiano aggiunge una nota cremosa, creando un'armonia di sapori."
+    }
+  },
+  "Супа Страчатела с пилешко и спанак": {
+    "bg": {
+      "name": "Супа Страчатела с пилешко и спанак",
+      "description": "Тази топла и ароматна супа съчетава деликатен вкус на пилешко месо с лекотата и свежестта на спанака. Подходяща е за зимни и пролетни дни, като се сервира топла, с хрупкав хляб. Богата на витамини и белтъчини, тази супа е здравословен избор за цялото семейство."
+    },
+    "en": {
+      "name": "Stracciatella Soup with Chicken and Spinach",
+      "description": "This warm and aromatic soup combines the delicate flavor of chicken with the lightness and freshness of spinach. Suitable for winter and spring days, served hot with crispy bread. Rich in vitamins and proteins, this soup is a healthy choice for the whole family."
+    },
+    "it": {
+      "name": "Zuppa di Stracciatella con pollo e spinaci",
+      "description": "Questa zuppa calda e profumata combina il delicato sapore del pollo con la leggerezza e la freschezza degli spinaci. Adatta per i giorni d'inverno e primavera, servita calda con pane croccante. Ricca di vitamine e proteine, questa zuppa è una scelta salutare per tutta la famiglia."
+    }
+  },
+  "Фокача с розмарин и маслини": {
+    "bg": {
+      "name": "Фокача с розмарин и маслини",
+      "description": "Фокача е италиански хляб, който се изпича до златисто и е типично наситен с аромат на розмарин. Обикновено се украсява с маслини, които придават леко солен и богат вкус. Този вид фокача е пухкав, с хрупкава коричка и е чудесен като апетитна закуска или придружител на различни ястия."
+    },
+    "en": {
+      "name": "Focaccia with Rosemary and Olives",
+      "description": "Focaccia is an Italian flatbread, baked until golden and fragrant with rosemary. It is typically topped with olives, which add a salty and rich flavor. This type of focaccia is fluffy with a crispy crust and makes a delicious snack or accompaniment to various dishes."
+    },
+    "it": {
+      "name": "Focaccia con rosmarino e olive",
+      "description": "La focaccia è un pane italiano, cotto fino a diventare dorato, ricco di aroma di rosmarino. Di solito è decorata con olive, che conferiscono un sapore salato e ricco. Questa focaccia è soffice, con una crosta croccante, perfetta come spuntino o accompagnamento di vari piatti."
+    }
   }
 }
