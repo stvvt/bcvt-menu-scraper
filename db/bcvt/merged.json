@@ -6522,12 +6522,24 @@
         "currency": "лв",
         "weight": "300",
         "unit": "гр"
+      },
+      {
+        "dateText": "01/12",
+        "date": "2026-12-01",
+        "price": "1.65",
+        "currency": "EUR",
+        "weight": "300",
+        "unit": "гр"
       }
     ],
     "images": [
       {
         "date": "2025-10-10",
         "imageUrl": "https://bcvt.eu/sbf/bgerp/_tb_/55f48330-200.jpg"
+      },
+      {
+        "date": "2026-12-01",
+        "imageUrl": "https://bcvt.eu/sbf/bgerp/_tb_/55f48330-200.webp"
       }
     ]
   },
@@ -18457,6 +18469,10 @@
       {
         "date": "2026-03-20",
         "imageUrl": "https://bcvt.eu/sbf/bgerp/_tb_/da45c36c-200.jpg"
+      },
+      {
+        "date": "2026-12-01",
+        "imageUrl": "https://bcvt.eu/sbf/bgerp/_tb_/9a3aa799-200.webp"
       }
     ]
   },
@@ -19345,6 +19361,10 @@
       {
         "date": "2026-07-08",
         "imageUrl": "https://bcvt.eu/sbf/bgerp/_tb_/15ad7c25-200.jpg"
+      },
+      {
+        "date": "2026-12-01",
+        "imageUrl": "https://bcvt.eu/sbf/bgerp/_tb_/2ffb0f19-200.webp"
       }
     ]
   },
