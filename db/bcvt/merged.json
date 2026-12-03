@@ -2237,6 +2237,20 @@
     "images": []
   },
   {
+    "name": "ГАРНИТУРА домати, краставици,чушка и боб",
+    "prices": [
+      {
+        "dateText": "03/12",
+        "date": "2026-12-03",
+        "price": "1.50",
+        "currency": "EUR",
+        "weight": "120",
+        "unit": "гр"
+      }
+    ],
+    "images": []
+  },
+  {
     "name": "ГАРНИТУРА домати, чушка, сирене и маслини",
     "prices": [
       {
@@ -2646,6 +2660,14 @@
         "date": "2026-01-08",
         "price": "2.09",
         "currency": "лв",
+        "weight": "120",
+        "unit": "гр"
+      },
+      {
+        "dateText": "03/12",
+        "date": "2026-12-03",
+        "price": "1.10",
+        "currency": "EUR",
         "weight": "120",
         "unit": "гр"
       }
@@ -8192,6 +8214,10 @@
       {
         "date": "2025-07-28",
         "imageUrl": "https://bcvt.eu/sbf/bgerp/_tb_/821f4adc-200.jpg"
+      },
+      {
+        "date": "2026-12-03",
+        "imageUrl": "https://bcvt.eu/sbf/bgerp/_tb_/821f4adc-200.webp"
       }
     ]
   },
@@ -13245,6 +13271,20 @@
     ]
   },
   {
+    "name": "Ризото с аспержи и спанак",
+    "prices": [
+      {
+        "dateText": "03/12",
+        "date": "2026-12-03",
+        "price": "3.55",
+        "currency": "EUR",
+        "weight": "300",
+        "unit": "гр"
+      }
+    ],
+    "images": []
+  },
+  {
     "name": "Ризото с гъби",
     "prices": [
       {
@@ -14134,6 +14174,20 @@
         "price": "5.48",
         "currency": "лв",
         "weight": "200",
+        "unit": "гр"
+      }
+    ],
+    "images": []
+  },
+  {
+    "name": "Салата домати, краставици,чушка и боб",
+    "prices": [
+      {
+        "dateText": "03/12",
+        "date": "2026-12-03",
+        "price": "2.80",
+        "currency": "EUR",
+        "weight": "250",
         "unit": "гр"
       }
     ],

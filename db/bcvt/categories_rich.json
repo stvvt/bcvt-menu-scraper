@@ -10330,5 +10330,47 @@
       "name": "Focaccia con rosmarino e olive",
       "description": "La focaccia è un pane italiano, cotto fino a diventare dorato, ricco di aroma di rosmarino. Di solito è decorata con olive, che conferiscono un sapore salato e ricco. Questa focaccia è soffice, con una crosta croccante, perfetta come spuntino o accompagnamento di vari piatti."
     }
+  },
+  "ГАРНИТУРА домати, краставици,чушка и боб": {
+    "bg": {
+      "name": "Гарнитура домати, краставици, чушка и боб",
+      "description": "Свежа и здравословна гарнитура, състояща се от нарязани пресни домати, краставици, чушки и сварен боб. Тази комбинация е често срещана като допълнение към основни ястия в българската кухня, особено в летните месеци, когато продуктите са свежи и ароматни."
+    },
+    "en": {
+      "name": "Vegetable and Bean Garnish",
+      "description": "A fresh and healthy garnish consisting of chopped fresh tomatoes, cucumbers, peppers, and boiled beans. This combination is commonly served as a side dish to main courses in Bulgarian cuisine, especially during the summer months when the produce is fresh and fragrant."
+    },
+    "it": {
+      "name": "Decorazione di verdure e fagioli",
+      "description": "Una decorazione fresca e salutare composta da pomodori freschi tagliati, cetrioli, peperoni e fagioli cotti. Questa combinazione è spesso servita come contorno ai piatti principali nella cucina bulgara, soprattutto durante l'estate, quando i prodotti sono freschi e aromatici."
+    }
+  },
+  "Ризото с аспержи и спанак": {
+    "bg": {
+      "name": "Ризото с аспержи и спанак",
+      "description": "Това е кремообразно италианско ястие, което включва подбрани зърна ориз, сварени с бульон до мекота. Добавени са свежи аспержи и спанак, които придават свежест и зелена цвят. Обикновено се поднася топло, като се гарнира с пармезан."
+    },
+    "en": {
+      "name": "Asparagus and Spinach Risotto",
+      "description": "This is a creamy Italian dish made with selected rice grains cooked in broth until tender. Fresh asparagus and spinach are added, giving it a fresh flavor and green color. It is usually served warm, garnished with Parmesan cheese."
+    },
+    "it": {
+      "name": "Risotto con asparagi e spinaci",
+      "description": "Questo è un piatto cremoso italiano preparato con riso selezionato, cotto nel brodo fino a renderlo tenero. Sono aggiunti asparagi freschi e spinaci, che conferiscono freschezza e colore verde. Di solito viene servito caldo, guarnito con Parmigiano."
+    }
+  },
+  "Салата домати, краставици,чушка и боб": {
+    "bg": {
+      "name": "Салата домати, краставици, чушка и боб",
+      "description": "Тази свежа салата включва нарязани домати, краставици, чушки и сварен боб. Подходяща е като лека закуска или гарнитура към основни ястия, с освежаващ вкус и обилна зелена палитра."
+    },
+    "en": {
+      "name": "Tomato, Cucumber, Pepper, and Bean Salad",
+      "description": "This fresh salad includes chopped tomatoes, cucumbers, peppers, and cooked beans. It is suitable as a light snack or a side dish to main courses, offering a refreshing taste and a vibrant green palette."
+    },
+    "it": {
+      "name": "Insalata di pomodori, cetrioli, peperoni e fagioli",
+      "description": "Questa insalata fresca include pomodori tritati, cetrioli, peperoni e fagioli cotti. È adatta come spuntino leggero o contorno ai piatti principali, offrendo un gusto rinfrescante e una tavolozza di verdi vivaci."
+    }
   }
 }
